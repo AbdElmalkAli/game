@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+    <!-- 1-50 -->
+    <div class="home-img d-flex justify-content-center align-items-center">
+        <div class="w-50">
+                    <div class="bg-light text-center text-capitalize py-3 rounded">
+            <h2 >guess number between 1-50</h2>
+        </div>
+<!-- input + button -->
+<div class="my-4 bg-light rounded d-flex justify-content-around py-3">
+<input id="inputnumber" class="number form-control w-75" type="number" placeholder="guess the number">
+<button class="text-light bg-black btn btn-dark" id="btn">check</button>
+</div>
+<!-- message -->
+<p class="text-danger fw-semibold text-capitalize"></p>
+<div class=" bg-light rounded  py-4 text-capitalize" >
+    <p class="message" id="message"></p>
+    <p>no.of gussess: 0</p>
+    <p>guessed number are: none</p>
+</div>
+        </div>
+
+    </div>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
